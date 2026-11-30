@@ -1465,7 +1465,7 @@ var STEPS_SAT=7*CFG.goals.steps-5*CFG.steps.weekday-CFG.steps.sunday;
    Calories: dayTarget(t). Weight goal: CFG.goals / CFG.w.target. Everything else: PLANV. */
 /* Dan, 22 Nov: "140 is a load of crap, it should be at least 0.8 g per pound." 0.8 g/lb of about 127-130 lb is about 102-104 g: that is the aim,
    100 g counts as on target, and 130+ is a bonus (about 1 g/lb), never a need. */
-var PLANV={protein:105,proteinMin:100,proteinHi:130,feed:[30,40],feeds:3,gym:{lo:4,hi:4},sleep:{lo:8,hi:9},
+var PLANV={protein:105,proteinMin:100,proteinHi:130,feed:[30,40],feeds:3,gym:{lo:4,hi:6},sleep:{lo:8,hi:9},
   steps:{floor:8000,lo:11000,loFull:12000,hi:13000,strain:14000,week:80000},hard:2,fish:[2,3]};
 function planNow(t){t=t||today();var full=false,walk=false;try{full=push2Mode(t).k==='full';walk=walkWeekOn(t);}catch(e){}
   var st=PLANV.steps,k=CFG.kcal.avg;try{k=dayTarget(t);}catch(e){}
@@ -12542,7 +12542,8 @@ function dzCall(t){var L=null,W=null,N=null;try{L=greenLight();}catch(e){}try{W=
     L?{e:L.e,t:L.t,w:L.w||''}:{e:'🟢',t:'Good to go',w:''};
   if(ill&&ill.ago<=1)col=ill.sev>=3?'var(--bad)':'var(--warn)';
   var lift='';if(dow(t)===CFG.camp.offDay)lift='Stress-free Saturday: no weights today.';
-    else if(G.n>=PLANV.gym.lo)lift='All '+PLANV.gym.lo+' lifting days done this week. No extra session: that is your rule, and rest is where it lands.';
+    else if(G.n>=PLANV.gym.hi)lift='All '+PLANV.gym.hi+' lifting days done this week: the top of your range. Rest is where it lands now.';
+    else if(G.n>=PLANV.gym.lo)lift=G.n+' lifts this week: your '+PLANV.gym.lo+' are done. An extra session (up to '+PLANV.gym.hi+') only if sleep, morning HR and energy are all good; otherwise rest.';
     else if((S.days[t]||{}).gym)lift='Lifted today ('+esc(SPLIT_NAME[(S.days[t]||{}).split]||'gym')+'). '+(PLANV.gym.lo-G.n)+' left this week.';
     else lift='Next lift: <b>'+esc(nl&&SPLIT_NAME[nl.sp]?SPLIT_NAME[nl.sp]:'your next split')+'</b>'+(nl&&nl.detail&&nl.detail.length?' (most sets to come: '+esc(nl.detail.slice(0,2).join(', '))+')':'')+' · '+G.n+' of '+PLANV.gym.lo+' this week. Legs go the day after a hard run, never the day before.';
   var run=N?N.txt:'';if(ill&&ill.ago<=1)run=ill.sev>=3?'No running today. Rest is the training while you are ill.':'No hard running until the cold clears. An easy run only if you feel completely fine; resting is just as good. Next hard session when you are well: <b>'+esc(N&&N.k?(PROG25.filter(function(x){return x.k===N.k;})[0]||{}).n||'':'')+'</b>.';
@@ -12812,8 +12813,8 @@ function dzTrain(){var t=today(),W=null,N=null;try{W=prog25Week(t);N=prog25Next(
       {aside:'<span class="dz-pill">'+dzHardWeek(t)+' of '+PLANV.hard+' hard</span>'})+
     dzCard('🎯 The three tests',tests+'<p class="dz-note">The bar fills as your 2026 best closes on the goal. Sub-17 and sub-4:50 may honestly land in the spring camp, when your 2025 bests came.</p>')+
     dzCard('📜 Recent runs · 4 weeks',runs.length?'<div class="dz-list">'+runs.map(function(x){var m=x.m;return '<div class="dz-li"><span class="dz-lid">'+fmtS(x.d)+'</span><span>'+(m.hard&&!m.sprint?'⚡ ':'🏃 ')+esc(m.label)+'</span><span class="mono dz-dim">'+(m.km?f1(m.km)+' km':'')+(m.repAvg?' · '+mmss(m.repAvg)+'/rep':(m.pace?' · '+pace(m.pace):''))+'</span></div>';}).join('')+'</div>':'<div class="dz-empty">No runs in the last 4 weeks. Rest counts.</div>')+'</div>'+
-    '<div>'+dzCard('🏋️ Lifting · '+G.n+' of '+PLANV.gym.lo+' this week','<div class="dz-stats">'+dzStat('Sessions',G.n+'<small> / '+PLANV.gym.lo+'</small>',G.n>=PLANV.gym.lo?'done: no 5th':'this week')+'</div>'+(G.sp.length?'<div class="dz-tags">'+G.sp.map(function(s){return '<span class="dz-chip">🏋️ '+esc(SPLIT_NAME[s]||s)+'</span>';}).join('')+'</div>':'')+
-      '<h3 class="dz-h3">Hard sets per muscle this week</h3>'+mus+'<p class="dz-note">Chest, back, shoulders and legs: 10–13 a week (your range). Arms also get work from every press and pull.</p>'+'<p class="dz-note">Your rules: '+PLANV.gym.lo+' lifting days, never a 5th · legs the day after a hard run, never the day before · 1–2 full rest days · Saturday stress-free.</p>')+
+    '<div>'+dzCard('🏋️ Lifting · '+G.n+' of '+PLANV.gym.lo+' this week','<div class="dz-stats">'+dzStat('Sessions',G.n+'<small> / '+PLANV.gym.lo+'</small>',G.n>=PLANV.gym.lo?'base done, up to '+PLANV.gym.hi:'this week')+'</div>'+(G.sp.length?'<div class="dz-tags">'+G.sp.map(function(s){return '<span class="dz-chip">🏋️ '+esc(SPLIT_NAME[s]||s)+'</span>';}).join('')+'</div>':'')+
+      '<h3 class="dz-h3">Hard sets per muscle this week</h3>'+mus+'<p class="dz-note">Chest, back, shoulders and legs: 10–13 a week (your range). Arms also get work from every press and pull.</p>'+'<p class="dz-note">Your rules: '+PLANV.gym.lo+' to '+PLANV.gym.hi+' lifting days (the 5th and 6th only on good weeks) · legs the day after a hard run, never the day before · 1–2 full rest days · Saturday stress-free.</p>')+
     (str?'<div class="dz-legacy">'+str+'</div>':'')+
     dzCard('📜 Gym log · 4 weeks',gymDays.length?'<div class="dz-list">'+gymDays.map(function(x){var s=x.r.sets||{},k=Object.keys(s);return '<div class="dz-li"><span class="dz-lid">'+fmtS(x.d)+'</span><span>🏋️ '+esc(SPLIT_NAME[x.r.split]||'Gym')+'</span><span class="mono dz-dim">'+k.map(function(m){return m+' '+s[m];}).join(' · ')+'</span></div>';}).join('')+'</div>':'<div class="dz-empty">No gym sessions logged in the last 4 weeks.</div>')+'</div></div>';}
 
