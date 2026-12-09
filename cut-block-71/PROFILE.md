@@ -327,3 +327,4 @@ Data & backup → Load to bring it across.
 - 8 Dec 2026: uni break 24 Dec 2026 - Sun 3 Jan 2027 (Dan, corrected); uni resumes MONDAY 4 Jan 2027. Plan: rest from 25 Dec, app redesign 27 Dec - 1 Jan, training ramp and the next block timed around uni restarting.
 - 9 Dec (app): live v306 adds a "📉 Lost since day 1" tile on the camp view (first camp weigh-in vs latest, lb a week once 7+ days apart, healthy pace 0.5–1% of body weight a week). Added in dzCampModel (w0/w1/lost/lostWk/okLo/okHi) + dzLostTxt. Mac source must carry this over with the v305 XCAMP values.
 - 9 Dec (app): live v307 also adds a "📉 Lost since day 1" bar row in xcampHTML, just under the Weight 124–125.9 row (bar fills from the day-1 weight to 125.9; carry over).
+- 9 Dec (app): live v308 moves the Dashboard camp "Lost since day 1" from a tile to a bar row after the weekly-photo row in dzCampView (fills day-1 weight → wHi). Carry over.
