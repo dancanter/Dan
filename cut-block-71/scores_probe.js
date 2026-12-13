@@ -1,0 +1,14 @@
+const {chromium}=require('playwright');const fs=require('fs');
+(async()=>{const b=await chromium.launch();const p=await b.newPage();
+let S=JSON.parse(fs.readFileSync(process.argv[2]));S=S.data||S;
+await p.addInitScript(s=>{try{localStorage.setItem('cutblock71.v1',s);}catch(e){}},JSON.stringify(S));
+p.on('pageerror',e=>console.error('ERR',e.message.slice(0,150)));
+await p.goto('file://'+process.cwd()+'/live/probe.html');await p.waitForTimeout(4000);
+const r=await p.evaluate(()=>{const o={};const tr=(k,f)=>{try{o[k]=f();}catch(e){o[k]='ERR '+e.message;}};
+tr('today',()=>__X.today());
+tr('cz',()=>__X.czScores().map(x=>({k:x.k||x.id||x.name||x.title,s:x.score??x.v??x.value,band:x.band||x.lbl||x.label})));
+tr('stress',()=>{const x=__X.stressScore();return [x.score,x.band[0],x.parts.map(p=>p.txt+' +'+p.pts)];});
+tr('cort',()=>{const x=__X.cortisolScore();return JSON.stringify(x).slice(0,1500);});
+tr('long',()=>JSON.stringify(__X.longevityScores()).slice(0,2500));
+tr('health',()=>window.GLOW&&window.GLOW.health&&window.GLOW.health());
+return o;});console.log(JSON.stringify(r,null,1));await b.close();})();
