@@ -344,3 +344,4 @@ Data & backup → Load to bring it across.
 - 10 Dec (skin): Dan will say when he has bought azelaic acid, Hyalu B5 and CeraVe PM lotion. THEN build his final routine (with everything he already has) and a 4-week start plan (one new product a week, azelaic ramp) until it is second nature. He knows SPF50 daily is the No. 1 step. Caffeine eye serum: optional, only if he already has it.
 - 11 Dec 2026: camp card now shows Dan's 234,000-step goal as a bar (13,000 a day, pace, to go, per day needed) — live v318.
 - 13 Dec 2026 (Dan): ALL his study hours are deep work. Whenever study is logged, set days[d].deep = days[d].study too (back-filled 27 Nov and 7-11 Dec).
+- 13 Dec 2026 (Dan): sections progress = 2 of 6 done this week (plus the TMA, finished 8 Dec). 4 sections left by 24 Dec. Camp study 14.5 h / 26 (all deep).
