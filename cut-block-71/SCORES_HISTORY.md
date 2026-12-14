@@ -1,0 +1,8 @@
+# Dashboard scores, weekly (Sunday 21:00 snapshot from the app's own functions)
+Readiness, Sleep, Nutrition, Cellular, Shred, Muscle, Run fitness, Study, Longevity (overall/today), Cortisol (0 best), Stress (0 best), RHR 7d, VO2max, Health age
+
+| Week ending | Ready | Sleep | Nutr | Cell | Shred | Muscle | Run | Study | Longevity | Cortisol | Stress | RHR | VO2 | Health age |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 29 Nov (flu) | 57 | – | 82 | 88 | 84 | 73 | 70 | 85 | 89 / 76 | 27 Raised | 80 Very high | 57 | 59 | 20 |
+| 6 Dec (France reset, little logged) | 77 | – | – | 73 | 64 | 60 | 60 | 15 | 88 / 56 | 5 Best | 30 Moderate | 55 | 59 | 20 |
+| 13 Dec (camp wk 1) | 89 | 90 | 77 | 85 | 77 | 85 | 70 | 100 | 87 / 88 | 13 Decent | 40 Moderate | 49 | 59 | 20 |
