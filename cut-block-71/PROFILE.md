@@ -358,3 +358,9 @@ Data & backup → Load to bring it across.
 - 14 Dec 2026 (Dan, Jan–mid-March template agreed in principle): runs = 1–2 hard runs + short sprints (60–80 m) + sometimes 2–3 x 200–300 m sprints, or an easy run / walk; gym 4–5 as normal; steps 8,000–12,000 (no chasing). My added rules: 200–300 m reps count as a HARD session (max 2 quality sessions a week in total: hard runs + 200–300s); short 60–80 m sprints don't count; 1 full rest day + stress-free Saturday; deload every 4–6 weeks (week 6 = deload + diet break); calories set from 2-week averages (~1,900–2,000 start, fewer steps = slightly less burn); legs the day after a hard session. Final version built at the post-Boxing Day planning.
 - 14 Dec 2026 (Dan): stress score added to the dashboard Scores tiles (app v324), next to cortisol, 0 = best, tap for what's in it and what brings it down.
 - 15 Dec 2026 (Dan): agrees he's doing too many steps. From now (rest of camp too): steps about 8,000–12,000 a day, never chased; walk for enjoyment.
+- 15 Dec 2026 (Dan) — POST-XMAS PLAN, designing now (decisions so far):
+  * Start: rest from 25 Dec (days set in the 24 Dec review) -> Week 0 ramp from his first training day to Sun 3 Jan -> Phase 1 starts Mon 4 Jan (with uni).
+  * NO fixed end date: Phase 1 "Glide" runs until his weekly average sits at 122–124 lb; then Phase 2 "Hold" = same routine, calories slowly raised to maintenance (+100–150 kcal every 1–2 weeks while weight holds). Potentially the routine for life if he keeps improving (looks + times).
+  * Gym: his CURRENT split (shoulders+forearms, chest+triceps, back+biceps, legs), 4 a week + a 5th (side delts + arms) when fresh.
+  * Weight target 122–124 by weekly average.
+  * Running: 1–2 hard runs, short sprints (60–80 m), sometimes 2–3 x 200–300 m (counts as hard; max 2 hard efforts a week), easy run or walk. Steps 8–12k.
