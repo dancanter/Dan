@@ -366,3 +366,6 @@ Data & backup → Load to bring it across.
   * Running: 1–2 hard runs, short sprints (60–80 m), sometimes 2–3 x 200–300 m (counts as hard; max 2 hard efforts a week), easy run or walk. Steps 8–12k.
   * Calories (Dan): 1,799–1,899 — my rule: 1,899 on hard-run and leg days, 1,799 on other days; never under 1,799; if fatigue markers rise (RHR +3, poor sleep, stress 50+) add 100–200 for a week. Adjust from 2-week averages.
   * Week order (Dan): NOT fixed — he trains by how he feels, prioritising the most important sessions. Use a weekly priority ladder (must-do: 1 hard run, shoulders, back, chest, legs; then 2nd hard effort / sprints, 5th gym (side delts + arms), easy run) with rules: hard efforts 48 h apart, legs not the day before a hard effort, 1 full rest day, app readiness light decides (green = top of the ladder, amber = upper gym or easy, red = rest).
+  * Meals: keep his 4 meals, upgraded (breakfast and lunch to 30–35 g protein; dinner rotation with oily fish 2–3x, shellfish 1x, lean beef/venison, chicken; evening bowl kept; kiwi; yolks for vit D/A/choline).
+  * Tracking: full logs (MFP + daily weigh-in) but judged on weekly averages only; Saturday optionally untracked.
+  * Progress: photos (same light, morning, same poses) + waist + body-fat estimate every 2 weeks.
