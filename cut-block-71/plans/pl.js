@@ -4,8 +4,8 @@ var PL_RO=null,PL_RSEL=null;
 function dzPlan(){return PL_HTML;}
 function plWeekAuto(){var t=today(),ws=mondayOf(t),o={},hn=0,i,d,r,map={delts:'sh',back:'back',chest:'chest',legs:'legs'};
   for(i=0;i<7;i++){d=addD(ws,i);if(d>t)break;r=S.days[d]||{};if(r.gym&&map[r.split])o[map[r.split]]=1;
-    (r.runs||[]).forEach(function(x){var m=runMeta(x);if(m.empty)return;if(m.sprint)o.spr=1;else if(m.hard)hn++;else o.easy=1;});}
-  if(hn>=1)o.hard=1;if(hn>=2)o.spr=1;return o;}
+    (r.runs||[]).forEach(function(x){if(x.k==='reps'&&!(x.laps&&x.laps.length)&&x.dm>0&&x.dm<=150&&(x.n||0)>0){o.sprs=1;return;}if(x.k==='reps'&&!(x.laps&&x.laps.length)&&x.dm>=200&&x.dm<=300){o.long=1;return;}var m=runMeta(x);if(m.empty)return;if(m.hard)hn++;else o.easy=1;});}
+  if(hn>=1)o.hard=1;if(hn>=2)o.long=1;return o;}
 function plAfter(){
   var $=function(s){return document.querySelector(s);};if(!$('#pl-glide'))return;
   var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -47,13 +47,13 @@ function plAfter(){
     hit.addEventListener('pointermove',move);hit.addEventListener('pointerdown',move);hit.addEventListener('pointerleave',hide);}
   if(PL_RO)PL_RO.disconnect();PL_RO=new ResizeObserver(draw);PL_RO.observe(svg);
   /* the ladder: ticks come from his logs this week, plus his own taps */
-  var LAD=[['hard','Hard run','the rotating session: 1 km, 800 m or 400 m reps',1],['sh','Shoulders + forearms','overhead press, lateral raises',1],['back','Back + biceps','pull-ups, rows, pulldowns',1],['chest','Chest + triceps','incline first',1],['legs','Legs','ideally the day after the hard run',1],['spr','Sprints or a 2nd hard effort','short sprints, or 200–300 m (counts as hard)',0],['fifth','5th session: side delts + arms','green days only',0],['easy','Easy run or walk','25–35 min, conversational',0]];
+  var LAD=[['hard','Hard run','the rotating session: 1 km, 800 m or 400 m reps',1],['sprs','Short sprints','6–8 × 80–100 m, full recovery',1],['sh','Shoulders + forearms','overhead press, lateral raises',1],['back','Back + biceps','pull-ups, rows, pulldowns',1],['chest','Chest + triceps','incline first',1],['legs','Legs','the day after the hard run, never the day before sprints',1],['long','200–300 m sprints or a 2nd hard run','counts as a hard effort',0],['fifth','5th session: side delts + arms','green days only',0],['easy','Easy run or walk','25–35 min, conversational',0]];
   var key=LS+'.plad.'+mondayOf(today()),man={};try{man=JSON.parse(localStorage.getItem(key)||'{}')||{};}catch(e){man={};}
   var auto=plWeekAuto(),isDone=function(k){return !!(auto[k]||man[k]);};
   function renderL(){
     $('#pl-ladder').innerHTML=LAD.map(function(x,i){var k=x[0],dn=isDone(k);return '<li class="'+(dn?'done':'')+(auto[k]?' auto':'')+'"><button type="button" id="pl-lad-'+k+'" data-plk="'+k+'" aria-pressed="'+(dn?'true':'false')+'" aria-label="'+esc(x[1])+': '+(dn?'done':'not done')+'">'+(dn?'✓':(i+1))+'</button><span class="nm">'+esc(x[1])+'<span class="sub">'+esc(x[2])+'</span></span><span class="tag '+(x[3]?'m':'b')+'">'+(x[3]?'Must':'Bonus')+'</span></li>';}).join('');
     var mc=LAD.filter(function(x){return x[3]&&isDone(x[0]);}).length,bc=LAD.filter(function(x){return !x[3]&&isDone(x[0]);}).length;
-    $('#pl-pbar').style.width=(mc/5*100)+'%';$('#pl-pnum').textContent=mc+' of 5 must-dos done'+(bc?' · '+bc+' bonus':'')+(mc===5?' · the week is complete':'');}
+    $('#pl-pbar').style.width=(mc/6*100)+'%';$('#pl-pnum').textContent=mc+' of 6 must-dos done'+(bc?' · '+bc+' bonus':'')+(mc===6?' · the week is complete':'');}
   $('#pl-ladder').addEventListener('click',function(e){var b=e.target.closest('button[data-plk]');if(!b)return;var k=b.dataset.plk;
     if(auto[k]){dzToast('Ticked from your logs this week');return;}man[k]=!man[k];if(!man[k])delete man[k];try{localStorage.setItem(key,JSON.stringify(man));}catch(er){}renderL();renderR();var nb=document.getElementById('pl-lad-'+k);if(nb)nb.focus();});
   $('#pl-clr').addEventListener('click',function(){man={};try{localStorage.setItem(key,'{}');}catch(er){}renderL();renderR();});
@@ -62,7 +62,7 @@ function plAfter(){
   function renderR(){
     document.querySelectorAll('#pl-rd button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.r===PL_RSEL?'true':'false');});
     if(!PL_RSEL)return;var n=LAD.filter(function(x){return !isDone(x[0]);})[0],o=$('#pl-rdOut');
-    if(PL_RSEL==='g')o.innerHTML=n?'<b>Go for the top of the ladder: '+esc(n[1])+'.</b> '+(n[0]==='legs'?'Check it isn\'t the day before a hard effort.':(n[0]==='hard'||n[0]==='spr')?'Check it\'s 48 h since your last hard effort and you didn\'t do legs yesterday.':''):'<b>Everything is ticked off.</b> Enjoy the day, or take a walk.';
+    if(PL_RSEL==='g')o.innerHTML=n?'<b>Go for the top of the ladder: '+esc(n[1])+'.</b> '+(n[0]==='legs'?'Check it isn\'t the day before sprints or a hard effort.':(n[0]==='hard'||n[0]==='long')?'Check it\'s 48 h since your last hard effort and you didn\'t do legs yesterday.':n[0]==='sprs'?'Full warm-up first, and not the day after legs.':''):'<b>Everything is ticked off.</b> Enjoy the day, or take a walk.';
     else if(PL_RSEL==='a'){var up=LAD.filter(function(x){return !isDone(x[0])&&['sh','back','chest','fifth','easy'].indexOf(x[0])>=0;})[0];o.innerHTML=up?'<b>Keep it moderate: '+esc(up[1])+'.</b> No hard running and no legs today. Stop 2–3 reps short of failure.':'<b>Easy day:</b> a walk and early to bed.';}
     else o.innerHTML='<b>Rest.</b> No training today. Eat your full calories, get daylight, and be in bed early with the phone out. Red twice this week? That\'s the sign to think about a deload.';}
   $('#pl-rd').addEventListener('click',function(e){var b=e.target.closest('button[data-r]');if(!b)return;PL_RSEL=b.dataset.r;renderR();});
