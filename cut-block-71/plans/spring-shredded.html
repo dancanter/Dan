@@ -1,0 +1,455 @@
+<title>Spring shredded plan</title>
+<meta name="claude:search" content="A personal training and lifestyle plan for a slow, steady cut into spring: a projected weight glide chart, a weekly priority ladder of gym and running sessions with tick boxes, a readiness guide, meals, sleep, skincare timeline and review rules. Dark, editorial design with a serif headline and gold accents, like a premium coaching handbook or fitness programme.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0d11;--p:#10141a;--p2:#161b23;--rule:#232b36;--ink:#ece8df;--ink2:#b9c0ca;--ink3:#8d96a4;--gold:#cfab66;--gold-s:#2b2415;--teal:#7cc4d6;--teal-s:#12303a;--good:#62c690;--warn:#e3aa4f;--bad:#e8706f}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:20}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-top:1px solid var(--rule)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0;color:var(--ink)}
+h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.01em}
+h1 i{color:var(--gold)}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:26px;margin-bottom:6px}
+p{margin:.5em 0}
+.lede{font-size:clamp(17px,1.8vw,20px);color:var(--ink2);max-width:60ch;margin-top:14px}
+.k{color:var(--ink3);font-size:14px}
+.gold{color:var(--gold)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header .in{display:flex;align-items:center;gap:18px;height:56px}
+.brand{flex:none;font-family:"Instrument Serif",Georgia,serif;font-size:22px;white-space:nowrap}
+.scroll{flex:1;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.scroll a{flex:none;color:var(--ink2);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:999px}
+.scroll a:hover,.scroll a:focus-visible{background:var(--p2);color:var(--ink);outline:none}
+.hero{border-top:0;padding-top:clamp(28px,4vw,56px)}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:18px;overflow:hidden}
+.fig{background:var(--p);padding:14px 16px}
+.fig b{display:block;font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:34px;line-height:1.1;color:var(--ink)}
+.fig span{color:var(--ink3);font-size:14px}
+.fig.wide{grid-column:1/-1}
+.chartwrap{margin-top:clamp(22px,3vw,36px);background:var(--p);border:1px solid var(--rule);border-radius:22px;padding:18px 18px 10px;position:relative}
+.chartwrap .cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.chartwrap .cap h3{font-size:24px;margin:0}
+#glide{display:block;width:100%;height:clamp(240px,34vw,380px);margin-top:8px;touch-action:pan-y}
+#glide text{font:13px Inter,system-ui,sans-serif;fill:var(--ink3)}
+#glide .lbl{fill:var(--ink2);font-weight:600}
+#tip{position:absolute;pointer-events:none;background:var(--p2);border:1px solid var(--rule);border-radius:12px;padding:8px 11px;font-size:14px;line-height:1.4;white-space:nowrap;opacity:0;transition:opacity .12s}
+#tip b{color:var(--ink)}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--ink3);font-size:14px;padding:6px 0;min-height:44px;display:flex;align-items:center}
+summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:6px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;color:var(--ink3);font-weight:500;font-size:14px;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule)}
+td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td b{color:var(--ink)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,4vw,56px);margin-bottom:clamp(20px,3vw,34px);align-items:end}
+.sh p{color:var(--ink2);max-width:62ch;margin:0}
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.ph{background:var(--p);border:1px solid var(--rule);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.ph .when{color:var(--gold);font-weight:600;font-size:14px}
+.ph h3{font-size:28px;margin:0}
+.ph p{color:var(--ink2);font-size:15px;margin:0}
+.ph.on{background:var(--teal-s);border-color:#24505d}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,28px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:var(--p);border:1px solid var(--rule);border-radius:20px;padding:clamp(16px,2.4vw,24px)}
+.card p,.card li{color:var(--ink2)}
+ul.clean{list-style:none;padding:0;margin:8px 0 0}
+ul.clean li{padding:9px 0;border-bottom:1px solid var(--rule)}
+ul.clean li:last-child{border-bottom:0}
+ul.clean b{color:var(--ink)}
+.ladder{list-style:none;padding:0;margin:0;counter-reset:l}
+.ladder li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule)}
+.ladder li:last-child{border-bottom:0}
+.ladder button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--rule);background:var(--p2);color:var(--ink3);font:600 15px Inter,sans-serif;cursor:pointer}
+.ladder button:focus-visible,.rd button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.ladder li.done button{background:var(--good);border-color:var(--good);color:#08160f}
+.ladder li.done .nm{color:var(--ink3);text-decoration:line-through;text-decoration-color:var(--ink3)}
+.ladder .nm{font-weight:600;color:var(--ink)}
+.ladder .sub{display:block;font-weight:400;color:var(--ink3);font-size:14px}
+.tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.tag.m{background:var(--gold-s);color:var(--gold)}
+.tag.b{background:var(--p2);color:var(--ink3)}
+.prog{height:8px;background:var(--p2);border-radius:99px;overflow:hidden;margin:10px 0 4px}
+.prog i{display:block;height:100%;background:var(--gold);border-radius:99px;width:0;transition:width .25s}
+.rowbtn{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{min-height:44px;border-radius:999px;border:1px solid var(--rule);background:var(--p2);color:var(--ink);font:500 15px Inter,sans-serif;padding:0 16px;cursor:pointer}
+.btn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.rd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.rd button{min-height:52px;border-radius:14px;border:1px solid var(--rule);background:var(--p2);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block;flex:none}
+.rd button[aria-pressed=true]{border-color:var(--ink2);background:#1d2430}
+#rdOut{margin-top:12px;padding:14px 16px;border-radius:14px;background:var(--p2);color:var(--ink2);min-height:72px}
+#rdOut b{color:var(--ink)}
+.sess{display:flex;flex-direction:column;gap:8px}
+.sess .meta{display:flex;flex-wrap:wrap;gap:6px}
+.big{font-family:"Instrument Serif",Georgia,serif;font-size:40px;line-height:1;color:var(--ink)}
+.goal{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.goal .bar{position:relative;height:10px;background:var(--p2);border-radius:99px;margin:8px 0 2px}
+.goal .bar i{position:absolute;inset:0 auto 0 0;background:var(--teal);border-radius:99px}
+.chips{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.chip{background:var(--p);border:1px solid var(--rule);border-radius:16px;padding:12px 10px}
+.chip b{display:block;color:var(--ink);font-size:15px;line-height:1.3}
+.chip span{font-size:13px;color:var(--ink3)}
+.chip.fish{border-color:#24505d;background:var(--teal-s)}
+.steps{list-style:none;padding:0;margin:0;position:relative}
+.steps li{position:relative;padding:0 0 22px 30px}
+.steps li::before{content:"";position:absolute;left:6px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--gold)}
+.steps li::after{content:"";position:absolute;left:11px;top:22px;bottom:-4px;width:1px;background:var(--rule)}
+.steps li:last-child::after{display:none}
+.steps .d{color:var(--gold);font-weight:600;font-size:14px}
+.steps b{color:var(--ink)}
+.steps p{color:var(--ink2);margin:2px 0 0}
+.year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin-top:8px}
+.year div{height:44px;border-radius:8px;display:flex;align-items:flex-end;padding:4px 6px;font-size:12px;color:#0a0d11;font-weight:600;overflow:hidden}
+.ylab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;font-size:13px;color:var(--ink3);margin-top:4px}
+.ylab span{text-align:center}
+.legend2{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:14px;color:var(--ink2)}
+.legend2 span{display:flex;align-items:center;gap:7px}
+.legend2 i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.note{border-left:2px solid var(--gold);padding:4px 0 4px 14px;color:var(--ink2);margin-top:14px}
+footer{padding-block:36px 56px;color:var(--ink3);font-size:14px}
+@media(max-width:900px){.hero-top,.sh,.grid2{grid-template-columns:minmax(0,1fr)}.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:minmax(0,1fr)}.chips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--ink3);font-size:13px}.stack td:empty{display:none}.year div{font-size:0;height:34px}.phases{grid-template-columns:minmax(0,1fr)}.fig b{font-size:28px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<header><div class="in">
+  <div class="brand">The Good Life<span class="gold">.</span></div>
+  <nav class="scroll" aria-label="Sections">
+    <a href="#timeline">Timeline</a><a href="#week">The week</a><a href="#running">Running</a><a href="#gym">Gym</a><a href="#food">Food</a><a href="#recovery">Recovery</a><a href="#looks">Looks</a><a href="#tracking">Tracking</a><a href="#life">For life</a>
+  </nav>
+</div></header>
+
+<section class="band hero"><div class="in">
+  <div class="hero-top">
+    <div>
+      <p class="k">Dan's plan from Christmas · version 1, drafted 15 Dec 2026</p>
+      <h1>Spring <i>shredded.</i></h1>
+      <p class="lede">Glide down to 122–124 lb without rushing, build wide shoulders, a full chest and a wide back, and let sleep and low stress do the work on your face and skin. You don't need to train harder. You need to recover better and keep going for longer.</p>
+    </div>
+    <div class="figs" role="list">
+      <div class="fig wide" role="listitem"><b>122–124 lb</b><span>goal zone, judged on weekly averages</span></div>
+      <div class="fig" role="listitem"><b>1,799–1,899</b><span>kcal a day, never under 1,799</span></div>
+      <div class="fig" role="listitem"><b>4 + 1</b><span>gym sessions, the 5th when fresh</span></div>
+      <div class="fig" role="listitem"><b>1–2</b><span>hard running efforts a week</span></div>
+      <div class="fig" role="listitem"><b>8 h+</b><span>sleep, always phone-free</span></div>
+    </div>
+  </div>
+
+  <div class="chartwrap" id="cw">
+    <div class="cap"><h3>The glide, projected</h3><span class="k">A projection, not your data. It assumes you start at about 126 lb after Christmas and lose 0.25–0.5 lb a week.</span></div>
+    <svg id="glide" role="img" aria-label="Projected weekly average weight from about 126 lb in early January, gliding into the 122 to 124 lb goal zone around early March, then holding there."></svg>
+    <div id="tip" role="status"></div>
+    <details><summary>Show the projection as a table</summary><div class="tw"><table id="ptab"><thead><tr><th>Week starting</th><th>Phase</th><th>Projected average</th><th>Range</th></tr></thead><tbody></tbody></table></div></details>
+  </div>
+</div></section>
+
+<section class="band" id="timeline"><div class="in">
+  <div class="sh"><h2>When it starts</h2><p>Your rest days are set in the 24 Dec camp review, so the plan bends around them. A longer rest just means a shorter ramp. Phase 1 always starts on Monday 4 January, the same day uni starts again, so you build one routine from day one.</p></div>
+  <div class="phases">
+    <div class="ph"><span class="when">From 25 Dec</span><h3>Rest</h3><p>3–7 full days, set on 24 Dec. Eat at maintenance (about 2,199), don't count calories on Christmas Day, and sleep. Expect 1–3 lb of water. It isn't fat.</p></div>
+    <div class="ph"><span class="when">Your first day back → Sun 3 Jan</span><h3>Ramp</h3><p>2–4 easy sessions at about 60–70%, at maintenance calories. It shakes off the rust without soreness wrecking your first uni week.</p></div>
+    <div class="ph on"><span class="when">Mon 4 Jan →</span><h3>Phase 1: Glide</h3><p>A small deficit and the priority ladder. It runs until your weekly average settles at 122–124, likely about 8–11 weeks.</p></div>
+    <div class="ph"><span class="when">When you're in the zone</span><h3>Phase 2: Hold</h3><p>The same routine. Calories go up 100–150 every 1–2 weeks until your weight stays steady. That's your maintenance level.</p></div>
+    <div class="ph"><span class="when">Late March →</span><h3>Spring season</h3><p>2 hard runs most weeks, sharpening for tests at 400 m, the mile and 5 km. Ripped and race-ready.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="week"><div class="in">
+  <div class="sh"><h2>The week: your priority ladder</h2><p>There's no fixed order. You train by how you feel and always do the most important session left. Tick sessions off as you go. Ticks reset every Monday and stay on this device only.</p></div>
+  <div class="grid2">
+    <div class="card">
+      <h3>This week</h3>
+      <div class="prog" aria-hidden="true"><i id="pbar"></i></div>
+      <p class="k" id="pnum">0 of 5 must-dos done</p>
+      <ol class="ladder" id="ladder"></ol>
+      <div class="rowbtn"><button class="btn" id="clr" type="button">Clear this week's ticks</button></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:clamp(16px,3vw,28px)">
+      <div class="card">
+        <h3>How do you feel this morning?</h3>
+        <p>Check the readiness light on your app's Today card, or go by feel.</p>
+        <div class="rd" id="rd">
+          <button type="button" data-r="g" aria-pressed="false"><span class="dot" style="background:var(--good)"></span>Green</button>
+          <button type="button" data-r="a" aria-pressed="false"><span class="dot" style="background:var(--warn)"></span>Amber</button>
+          <button type="button" data-r="r" aria-pressed="false"><span class="dot" style="background:var(--bad)"></span>Red</button>
+        </div>
+        <div id="rdOut" aria-live="polite">Pick a light to see what today should be.</div>
+      </div>
+      <div class="card">
+        <h3>The five rules</h3>
+        <ul class="clean">
+          <li><b>Hard efforts 48 h+ apart.</b> Hard runs and 200–300 m sprints both count. Never more than 2 in a week.</li>
+          <li><b>Never legs the day before a hard effort.</b> The day after is ideal.</li>
+          <li><b>1 full rest day a week,</b> plus your stress-free Saturday (they can be the same day).</li>
+          <li><b>Steps 8,000–12,000.</b> Walk because you enjoy it. Never chase a number.</li>
+          <li><b>When in doubt, go easier.</b> A missed bonus costs nothing. Accumulated fatigue costs you weeks.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="running"><div class="in">
+  <div class="sh"><h2>Running: hold the engine, sharpen in spring</h2><p>In Phase 1 you keep the intensity and cut the frequency. Studies on reduced training find that runners hold most of their fitness for weeks when the hard efforts stay hard. Then you build back to 2 hard runs over the last 3–4 weeks before late March.</p></div>
+  <div class="grid3">
+    <div class="card sess"><span class="tag m" style="align-self:flex-start">Must · hard effort</span><h3>The hard run</h3><p>Rotate the session each week so every kind of fitness gets worked:</p>
+      <ul class="clean"><li><b>4 × 1 km</b> at 3:10–3:13/km</li><li><b>4 × 800 m</b> at about 2:23</li><li><b>5–6 × 400 m</b>, last 120–150 m uphill, at 64–69 s plus 3–4 s for the hill</li></ul>
+      <p class="k">Carbs 2–3 h before. Wear a light layer.</p></div>
+    <div class="card sess"><span class="tag b" style="align-self:flex-start">Bonus · two kinds</span><h3>Sprints</h3>
+      <ul class="clean"><li><b>Short:</b> 6–8 × 60–80 m uphill with full rest. This is power, not fatigue, so it doesn't count as hard.</li><li><b>Long:</b> 2–3 × 200–300 m. These are flat-out and lactic, so <b>they count as a hard effort</b>.</li></ul>
+      <p class="k">Warm up first: 10 min easy, drills, then 2–3 build-ups (runs that start easy and finish fast). Cold sprints are how hamstrings get pulled.</p></div>
+    <div class="card sess"><span class="tag b" style="align-self:flex-start">Bonus</span><h3>Easy run or walk</h3><p><b>25–35 min at 4:30–5:00/km</b>, truly conversational, or just a walk. Do it on days you feel good, never to hit a count.</p><p class="k">If you're running faster than about 4:20/km, it isn't an easy run any more.</p></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3>Spring targets</h3>
+    <p>Your bests and where you're heading in spring.</p>
+    <div class="grid3" id="goals"></div>
+  </div>
+</div></section>
+
+<section class="band" id="gym"><div class="in">
+  <div class="sh"><h2>Gym: your split, the minimum effective dose</h2><p>4 sessions a week on your own split, plus a 5th (side delts and arms) when sleep, energy and morning resting HR are all good. The 5th gives your shoulders a second hit each week, and shoulders are the key muscle for the wide look.</p></div>
+  <div class="tw"><table class="stack">
+    <thead><tr><th>Session</th><th>Sets</th><th>Lead with</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td><b>Shoulders + forearms</b></td><td>8–10 delts + 4–6 forearms</td><td>Overhead press, then lateral raises</td><td>Lateral raises 12–20 reps, every delt head covered</td></tr>
+      <tr><td><b>Chest + triceps</b></td><td>10–12 chest + 4–6 triceps</td><td>Incline press first</td><td>The upper chest drives the "full" look</td></tr>
+      <tr><td><b>Back + biceps</b></td><td>10–14 back + 4–6 biceps</td><td>Pull-ups or chin-ups</td><td>Width (pulldowns) and thickness (rows)</td></tr>
+      <tr><td><b>Legs</b></td><td>10–14 total</td><td>Squat or leg press</td><td>Running already loads your legs. 19 sets is too many in a cut</td></tr>
+      <tr><td><b>5th: side delts + arms</b></td><td>4–6 side delts + 3–4 biceps + 3–4 triceps</td><td>Cable or dumbbell laterals</td><td>Only on green days. Skip it without guilt</td></tr>
+    </tbody></table></div>
+  <div class="grid3" style="margin-top:18px">
+    <div class="card"><div class="big">10–16</div><p>hard sets per muscle a week. Past this, extra sets mostly add fatigue in a deficit.</p></div>
+    <div class="card"><div class="big">6–12</div><p>reps on most lifts, stopping 1–2 reps short of failure. Lateral raises 12–20.</p></div>
+    <div class="card"><div class="big">+1</div><p>Beat last time on one main lift each session, by a rep or a little weight. That's progressive overload, and it's how you keep muscle while you cut.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="food"><div class="in">
+  <div class="sh"><h2>Food: your 4 meals, upgraded</h2><p>Same meals you enjoy, with the protein spread more evenly and the gaps filled with the best-absorbed foods. Weigh food raw. Keep salt and water steady every day. Gluten-free, always.</p></div>
+  <div class="grid2">
+    <div class="card"><span class="tag m">Hard-run and leg days</span><div class="big" style="margin-top:10px">1,899 kcal</div><p>Carbs about 200–215 g, mostly around the session. Protein 110–130 g.</p></div>
+    <div class="card"><span class="tag b">Every other day</span><div class="big" style="margin-top:10px">1,799 kcal</div><p>Carbs about 150–160 g with a bit more fat. Protein 110–130 g. Never under 1,799.</p></div>
+  </div>
+  <div class="tw" style="margin-top:18px"><table class="stack">
+    <thead><tr><th>Meal</th><th>Now</th><th>Upgrade</th><th>Protein</th></tr></thead>
+    <tbody>
+      <tr><td><b>Breakfast</b> · about 400</td><td>Porridge with Fage 2%, milk, cocoa</td><td>150 g Fage instead of 110 g, or 3 eggs + Kallo cakes + potato 2–3 days a week (yolks give vitamins D and A and choline)</td><td>30–35 g</td></tr>
+      <tr><td><b>Lunch</b> · about 425</td><td>Strawberry and avocado bowl</td><td>About 30 g collagen whey instead of 18 g, or add 100 g Fage. Cocoa here, not later</td><td>30–35 g</td></tr>
+      <tr><td><b>Dinner</b> · about 400–475</td><td>Beef or chicken with potatoes</td><td>The weekly rotation below, with potatoes or rice</td><td>35–45 g</td></tr>
+      <tr><td><b>Evening bowl</b> · about 575</td><td>Fage, kefir, berries, honey, 85% chocolate</td><td>Keep it. Add 2 kiwis some nights. On hard-run days, have the chocolate earlier or switch to 70%</td><td>35–40 g</td></tr>
+    </tbody></table></div>
+  <h3 style="margin-top:28px">The dinner rotation</h3>
+  <p class="k">Oily fish 2–3 times and shellfish once a week. Swap the order freely.</p>
+  <div class="chips" style="margin-top:10px">
+    <div class="chip fish"><b>Wild salmon</b><span>vitamin D, omega-3</span></div>
+    <div class="chip"><b>Lean beef 5%</b><span>iron, zinc, B12</span></div>
+    <div class="chip fish"><b>Mackerel or trout</b><span>vitamin D, omega-3</span></div>
+    <div class="chip"><b>Chicken and rice</b><span>lean protein</span></div>
+    <div class="chip"><b>Mussels or oysters</b><span>zinc, B12, iron</span></div>
+    <div class="chip"><b>Venison or lean beef</b><span>iron, creatine</span></div>
+    <div class="chip fish"><b>Salmon or trout</b><span>the third oily fish</span></div>
+  </div>
+  <div class="note">Your lowest nutrients lately are <b>vitamin D, vitamin A, vitamin E and folate</b>. Oily fish and egg yolks cover D and A (food only, by your choice). Hazelnuts and avocado give E, and avocado, strawberries and kiwi give folate.</div>
+</div></section>
+
+<section class="band" id="recovery"><div class="in">
+  <div class="sh"><h2>Recovery: where the results happen</h2><p>Training is the signal. Sleep, food and calm are where your body actually builds muscle, burns fat and repairs your skin. Stress that's never switched off ages you. This part is not optional.</p></div>
+  <div class="grid3">
+    <div class="card"><h3>Sleep</h3><ul class="clean"><li><b>Bed without your phone, always.</b></li><li><b>8 h+,</b> and wake naturally.</li><li>Keep bedtime <b>roughly steady</b>, within about an hour.</li><li><b>10 minutes of daylight</b> in the morning sets your body clock.</li></ul></div>
+    <div class="card"><h3>Calm</h3><ul class="clean"><li><b>A stress-free Saturday</b> every week: no training, no numbers, see people.</li><li><b>1 full rest day</b> a week.</li><li>One thing a week that's just for fun.</li><li>Very little alcohol. It's one of the biggest causes of a puffy face and poor sleep.</li></ul></div>
+    <div class="card"><h3>The safety valve</h3><p>If any of these show up, <b>add 100–200 kcal for a week and train easier</b>:</p><ul class="clean"><li>Resting HR 3+ above your 48–50</li><li>The app's stress score over 50</li><li>Sleep getting worse, or waking tired after 8 h</li></ul></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3>Deloads: when you feel you need one</h3>
+    <p>A deload is a lighter week: <b>half the sets, the same weights, easy running only, food at maintenance</b>. Muscles, tendons and your nervous system catch up, and you come back stronger. You choose when, but I'll flag one if <b>stress stays over 50 for 3+ days</b>, <b>resting HR stays up 3+ for 3+ days</b>, <b>readiness shows red twice in a week</b>, or your <b>lifts start dropping</b>. Take one at least every 8 weeks.</p>
+  </div>
+</div></section>
+
+<section class="band" id="looks"><div class="in">
+  <div class="sh"><h2>Looks: skin, face and polish</h2><p>A chiselled face is mostly about body fat and steady water. Skin quality comes from SPF, one well-chosen active acid and a healthy skin barrier (the outer layer that keeps moisture in), used consistently. Azelaic acid takes 8–12 weeks to show, which lands right in March.</p></div>
+  <div class="grid2">
+    <div class="card">
+      <h3>The skin timeline</h3>
+      <ul class="steps" style="margin-top:12px">
+        <li><span class="d">13–26 Dec</span><p><b>Azelaic acid 2 nights a week,</b> 3+ days apart. Your skin gets used to it.</p></li>
+        <li><span class="d">27 Dec – 9 Jan</span><p><b>Every other night.</b></p></li>
+        <li><span class="d">From 10 Jan</span><p><b>Nightly.</b> It evens redness and tone, refines pores and calms breakouts.</p></li>
+        <li><span class="d">From mid-January</span><p><b>Add vitamin C in the morning</b> (The Ordinary ascorbyl glucoside 12%), once azelaic is calm. One new product at a time.</p></li>
+        <li><span class="d">March</span><p><b>Results show:</b> calmer, more even skin with more glow.</p></li>
+      </ul>
+      <p class="k">If you get burning or redness that lasts into the next day, stop azelaic first and use Cicaplast on the red patches.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:clamp(16px,3vw,28px)">
+      <div class="card"><h3>Morning and night</h3>
+        <div class="tw"><table class="stack"><thead><tr><th>When</th><th>Steps</th></tr></thead><tbody>
+          <tr><td><b>Morning</b></td><td>Cetaphil → vitamin C (from mid-January) → Torriden Dive-In → INKEY caffeine eye cream → <b>Ultrasun SPF50</b>, every day</td></tr>
+          <tr><td><b>Night</b></td><td>Cetaphil → Torriden → Anua azelaic acid (pea-sized) → INKEY eye cream → CeraVe PM. On dry nights, tallow and almond oil go on last</td></tr>
+        </tbody></table></div></div>
+      <div class="card"><h3>Face and polish</h3><ul class="clean">
+        <li><b>De-puff:</b> steady salt and water every day. Cold water and light gua sha in the morning help for a few hours.</li>
+        <li><b>Shaving:</b> a sharp blade, with the grain, after a warm shower, with Cicaplast on any red patches.</li>
+        <li><b>Haircut every 3–4 weeks.</b> Tidy brows, filling gaps only.</li>
+        <li><b>Posture:</b> chin slightly down and shoulders back sharpens the jaw instantly.</li>
+        <li><b>Never sunbeds.</b> Use gradual self-tan if you want colour.</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="tracking"><div class="in">
+  <div class="sh"><h2>Tracking: full logs, judged weekly</h2><p>Log everything, but only judge the trend. A single morning on the scale tells you about water. A weekly average tells you about fat.</p></div>
+  <div class="grid3">
+    <div class="card"><span class="tag m">Daily</span><ul class="clean"><li>Weigh in after the loo, before food</li><li>MyFitnessPal, with raw weights</li><li>Bed and wake times, and phone out</li><li>The readiness light</li><li class="k">Saturday can be untracked</li></ul></div>
+    <div class="card"><span class="tag m">Every Sunday</span><ul class="clean"><li>This week's average weight vs last week's</li><li>Dashboard scores, ▲ or ▼ for the week</li><li>The ladder: what got done</li><li>Next week's 3 priorities</li></ul></div>
+    <div class="card"><span class="tag m">Every 2 weeks</span><ul class="clean"><li>Photos in the same light, in the morning: front, side, back and face</li><li>Waist at the navel</li><li>A body-fat estimate</li><li>Calorie check (below)</li></ul></div>
+  </div>
+  <div class="tw" style="margin-top:18px"><table class="stack">
+    <thead><tr><th>2-week average change</th><th>What it means</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td><b>Losing 0.6 lb+ a week</b></td><td>Faster than you need</td><td>Add 100 kcal</td></tr>
+      <tr><td><b>Losing 0.25–0.5 lb a week</b></td><td>The glide, right on track</td><td>Change nothing</td></tr>
+      <tr><td><b>Under 0.2 lb a week, 2 checks in a row</b></td><td>A stall, or water hiding fat loss</td><td>Check raw weighing and logging first, then make more days 1,799. Never go under it</td></tr>
+      <tr><td><b>In the 122–124 zone for 2 weeks</b></td><td>Done</td><td>Phase 2: add 100–150 kcal every 1–2 weeks</td></tr>
+    </tbody></table></div>
+  <div class="note">In January, ask your GP about your annual coeliac review, with ferritin (iron stores), vitamin D, B12 and a lipid panel (cholesterol and other blood fats). Then your health markers are measured instead of estimated.</div>
+</div></section>
+
+<section class="band" id="life"><div class="in">
+  <div class="sh"><h2>For life: the year in seasons</h2><p>You don't stay in Glide mode forever. A body that looks great at 40 cycles through phases, spends most of the year at maintenance, and takes real time off. Only push one thing hard at a time.</p></div>
+  <div class="year" aria-hidden="true">
+    <div style="background:var(--gold)">Look</div><div style="background:var(--gold)"></div><div style="background:var(--gold)"></div>
+    <div style="background:var(--teal)">Perform</div><div style="background:var(--teal)"></div><div style="background:var(--teal)"></div><div style="background:var(--teal)"></div><div style="background:var(--teal)"></div><div style="background:var(--teal)"></div>
+    <div style="background:#8d96a4">Build</div><div style="background:#8d96a4"></div><div style="background:#5c6573">Off</div>
+  </div>
+  <div class="ylab" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+  <div class="grid2" style="margin-top:18px">
+    <ul class="clean card">
+      <li><b class="gold">Look · Jan to mid-March:</b> lean down slowly and build your upper body, on a small deficit.</li>
+      <li><b style="color:var(--teal)">Perform · late March to September:</b> the running season, with tests, PBs and summer. At maintenance.</li>
+      <li><b>Build · October to December:</b> SK297 and SK298 start. Muscle and strength, fewer runs, at maintenance or a very small surplus. A 1–2 week break in late September or early October.</li>
+      <li><b>Off · Christmas:</b> 4–7 days of total rest, family time, no tracking.</li>
+    </ul>
+    <div class="card"><h3>The 6 that matter for life</h3><ul class="clean">
+      <li><b>Sleep 8 h+,</b> phone out</li><li><b>Gym 4–5 a week,</b> the minimum effective volume</li><li><b>1–2 hard runs,</b> quality over quantity</li><li><b>Mostly at maintenance,</b> with one slow cut a year</li><li><b>SPF every day,</b> and a simple routine you actually stick to</li><li><b>Planned time off:</b> deloads, off-weeks, Saturdays</li></ul></div>
+  </div>
+  <div class="card" style="margin-top:14px"><h3>Still to decide</h3><p>Your exact rest days and first training day (in the 24 Dec review), your starting weight after Christmas, your spring test dates, and your study blocks for when uni restarts on 4 January.</p></div>
+</div></section>
+
+<footer class="band"><div class="in">The Good Life · Spring shredded, version 1 · drafted 15 Dec 2026. The projection and scores are estimates, not lab tests. Your weekly averages decide everything.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt=d=>d.getDate()+' '+MON[d.getMonth()];
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+
+/* ---------- projection ---------- */
+const START=new Date(2027,0,4), X0=new Date(2026,11,21), X1=new Date(2027,3,26);
+const proj=w=>({mid:Math.max(123,126-0.35*w),lo:Math.max(122.4,125.6-0.5*w),hi:Math.max(123.6,126.5-0.25*w)});
+const phaseOf=d=>{if(d<new Date(2026,11,25))return 'Camp';if(d<new Date(2026,11,30))return 'Rest (set on 24 Dec)';if(d<START)return 'Ramp';const w=(d-START)/6048e5;return 126-0.35*w>123?'Phase 1: Glide':'Phase 2: Hold'};
+const weeks=[];for(let w=0;w<=16;w++)weeks.push(w);
+$('#ptab tbody').innerHTML=weeks.filter(w=>w%2===0).map(w=>{const d=addDays(START,w*7),p=proj(w);return `<tr><td>${fmt(d)}</td><td>${esc(phaseOf(d))}</td><td>${p.mid.toFixed(1)} lb</td><td>${p.lo.toFixed(1)}–${p.hi.toFixed(1)} lb</td></tr>`}).join('');
+
+const svg=$('#glide'),tip=$('#tip'),cw=$('#cw');
+const NS='http://www.w3.org/2000/svg';
+let geo=null;
+function draw(){
+  const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+  const L=40,R=12,T=14,B=30,y0=121.5,y1=127.5;
+  const sx=d=>L+(d-X0)/(X1-X0)*(W-L-R), sy=v=>T+(y1-v)/(y1-y0)*(H-T-B);
+  let s='';
+  /* phase bands */
+  const bands=[[new Date(2026,11,25),new Date(2026,11,30),'Rest'],[new Date(2026,11,30),START,'Ramp']];
+  bands.forEach(([a,b,n])=>{s+=`<rect x="${sx(a)}" y="${T}" width="${sx(b)-sx(a)}" height="${H-T-B}" fill="#161b23"/>`;});
+  /* goal zone */
+  s+=`<rect x="${L}" y="${sy(124)}" width="${W-L-R}" height="${sy(122)-sy(124)}" fill="#2b2415" opacity=".9"/>`;
+  /* grid */
+  for(let v=122;v<=127;v++){s+=`<line x1="${L}" x2="${W-R}" y1="${sy(v)}" y2="${sy(v)}" stroke="#232b36" stroke-width="1"/><text x="${L-8}" y="${sy(v)+4}" text-anchor="end">${v}</text>`;}
+  for(let m=0;m<5;m++){const d=new Date(2027,m,1);if(d>X1)break;s+=`<text x="${sx(d)}" y="${H-8}" text-anchor="middle">${MON[m]}</text><line x1="${sx(d)}" x2="${sx(d)}" y1="${H-B}" y2="${H-B+5}" stroke="#3a4452"/>`;}
+  if(W>=520)s+=`<text x="${sx(new Date(2026,11,25))}" y="${H-8}" text-anchor="end">25 Dec</text>`;
+  /* fan + line */
+  const pts=weeks.map(w=>[addDays(START,w*7),proj(w)]);
+  const up=pts.map(([d,p])=>`${sx(d)},${sy(p.hi)}`).join(' '),dn=pts.slice().reverse().map(([d,p])=>`${sx(d)},${sy(p.lo)}`).join(' ');
+  s+=`<polygon points="${up} ${dn}" fill="#7cc4d6" opacity=".14"/>`;
+  s+=`<polyline points="${pts.map(([d,p])=>`${sx(d)},${sy(p.mid)}`).join(' ')}" fill="none" stroke="#7cc4d6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+  /* hold point */
+  const wh=(126-123)/0.35,dh=addDays(START,Math.round(wh*7));
+  s+=`<circle cx="${sx(dh)}" cy="${sy(123)}" r="5" fill="#7cc4d6" stroke="#10141a" stroke-width="2"/>`;
+  s+=`<circle cx="${sx(START)}" cy="${sy(126)}" r="5" fill="#cfab66" stroke="#10141a" stroke-width="2"/>`;
+  /* labels */
+  const narrow=W<520;
+  s+=`<text class="lbl" x="${sx(START)+9}" y="${sy(126)-10}">Glide starts · 4 Jan</text>`;
+  s+=`<text class="lbl" x="${sx(dh)}" y="${sy(123)-14}" text-anchor="${narrow?'middle':'start'}">${narrow?'Hold · early Mar':'In the zone, Hold starts · about early March'}</text>`;
+  s+=`<text x="${W-R-6}" y="${sy(122)-6}" text-anchor="end" fill="#cfab66" style="fill:#cfab66">goal zone 122–124</text>`;
+  if(!narrow)s+=`<text x="${(sx(new Date(2026,11,25))+sx(START))/2}" y="${T+16}" text-anchor="middle">rest + ramp</text>`;
+  /* hover layer */
+  s+=`<line id="xh" y1="${T}" y2="${H-B}" stroke="#b9c0ca" stroke-width="1" opacity="0"/><circle id="xd" r="5" fill="#7cc4d6" stroke="#10141a" stroke-width="2" opacity="0"/><rect id="hit" x="${L}" y="0" width="${W-L-R}" height="${H}" fill="transparent"/>`;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=s;
+  geo={sx,sy,L,R,W};
+  const hit=svg.querySelector('#hit');
+  const move=e=>{const r=svg.getBoundingClientRect(),x=(e.clientX-r.left);let w=Math.round(((x-L)/(W-L-R)*(X1-X0)+(+X0)-START)/6048e5);if(w<0||w>16){hide();return}
+    const d=addDays(START,w*7),p=proj(w),cx=sx(d);
+    const xh=svg.querySelector('#xh'),xd=svg.querySelector('#xd');xh.setAttribute('x1',cx);xh.setAttribute('x2',cx);xh.setAttribute('opacity','.5');xd.setAttribute('cx',cx);xd.setAttribute('cy',sy(p.mid));xd.setAttribute('opacity','1');
+    tip.innerHTML=`<b>Week of ${fmt(d)}</b><br>${esc(phaseOf(d))}<br>about <b>${p.mid.toFixed(1)} lb</b> · range ${p.lo.toFixed(1)}–${p.hi.toFixed(1)}`;
+    const cr=cw.getBoundingClientRect(),tx=r.left-cr.left+cx,tw=tip.offsetWidth;tip.style.left=Math.max(8,Math.min(cr.width-tw-8,tx-tw/2))+'px';tip.style.top=(r.top-cr.top+sy(p.mid)-tip.offsetHeight-14)+'px';tip.style.opacity=1;};
+  const hide=()=>{tip.style.opacity=0;const xh=svg.querySelector('#xh'),xd=svg.querySelector('#xd');if(xh)xh.setAttribute('opacity','0');if(xd)xd.setAttribute('opacity','0')};
+  hit.addEventListener('pointermove',move);hit.addEventListener('pointerdown',move);hit.addEventListener('pointerleave',hide);
+}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+
+/* ---------- ladder ---------- */
+const LAD=[
+  ['hard','Hard run','the rotating session: 1 km, 800 m or 400 m reps',1],
+  ['sh','Shoulders + forearms','overhead press, lateral raises',1],
+  ['back','Back + biceps','pull-ups, rows, pulldowns',1],
+  ['chest','Chest + triceps','incline first',1],
+  ['legs','Legs','ideally the day after the hard run',1],
+  ['spr','Sprints or a 2nd hard effort','short sprints, or 200–300 m (counts as hard)',0],
+  ['fifth','5th session: side delts + arms','green days only',0],
+  ['easy','Easy run or walk','25–35 min, conversational',0]];
+const today=new Date(),mon=addDays(today,-((today.getDay()+6)%7));
+const key='sp-ladder-'+mon.getFullYear()+'-'+(mon.getMonth()+1)+'-'+mon.getDate();
+let done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){done={}}
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(done))}catch(e){}};
+function renderL(){
+  $('#ladder').innerHTML=LAD.map(([k,n,sub,m],i)=>`<li class="${done[k]?'done':''}"><button type="button" id="lad-${k}" data-k="${k}" aria-pressed="${done[k]?'true':'false'}" aria-label="${esc(n)}: ${done[k]?'done':'not done'}">${done[k]?'✓':i+1}</button><span class="nm">${esc(n)}<span class="sub">${esc(sub)}</span></span><span class="tag ${m?'m':'b'}">${m?'Must':'Bonus'}</span></li>`).join('');
+  const mc=LAD.filter(x=>x[3]&&done[x[0]]).length;$('#pbar').style.width=(mc/5*100)+'%';
+  const bc=LAD.filter(x=>!x[3]&&done[x[0]]).length;
+  $('#pnum').textContent=mc+' of 5 must-dos done'+(bc?' · '+bc+' bonus':'')+(mc===5?' · the week is complete':'');
+}
+$('#ladder').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;const k=b.dataset.k;done[k]=!done[k];if(!done[k])delete done[k];save();renderL();const nb=document.getElementById('lad-'+k);if(nb)nb.focus();renderR();});
+$('#clr').addEventListener('click',()=>{done={};save();renderL();renderR();});
+renderL();
+
+/* ---------- readiness ---------- */
+let rsel=null;
+function nextUp(){return LAD.find(x=>!done[x[0]]);}
+function renderR(){
+  document.querySelectorAll('#rd button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===rsel?'true':'false'));
+  if(!rsel)return;const n=nextUp(),o=$('#rdOut');
+  if(rsel==='g')o.innerHTML=n?`<b>Go for the top of the ladder: ${esc(n[1])}.</b> ${n[0]==='legs'?'Check it isn\'t the day before a hard effort.':(n[0]==='hard'||n[0]==='spr')?'Check it\'s 48 h since your last hard effort and you didn\'t do legs yesterday.':''}`:'<b>Everything is ticked off.</b> Enjoy the day, or take a walk.';
+  else if(rsel==='a'){const up=LAD.find(x=>!done[x[0]]&&['sh','back','chest','fifth','easy'].includes(x[0]));o.innerHTML=up?`<b>Keep it moderate: ${esc(up[1])}.</b> No hard running and no legs today. Stop 2–3 reps short of failure.`:'<b>Easy day:</b> a walk and early to bed.';}
+  else o.innerHTML='<b>Rest.</b> No training today. Eat your full calories, get daylight, and be in bed early with the phone out. Red twice this week? That\'s the sign to think about a deload.';
+}
+$('#rd').addEventListener('click',e=>{const b=e.target.closest('button[data-r]');if(!b)return;rsel=b.dataset.r;renderR();});
+
+/* ---------- running goals ---------- */
+const G=[['400 m','57 s','sub-55 s',57,55],['Mile','4:53','sub-4:50',293,290],['5 km','17:17','sub-16:50',1037,1010]];
+$('#goals').innerHTML=G.map(([n,b,g,bv,gv])=>{return `<div class="goal"><span class="k">${esc(n)}</span><span class="big">${esc(g)}</span><span class="k">Best ${esc(b)} · ${Math.round(bv-gv)} s to go</span></div>`}).join('');
+}
+</script>

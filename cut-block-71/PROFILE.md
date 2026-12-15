@@ -372,3 +372,4 @@ Data & backup → Load to bring it across.
   * Deloads: when HE feels he needs one — triggers to suggest one: app stress 50+ for 3+ days, RHR 3+ above 48–50 for 3+ days, readiness red twice in a week, sleep poor, lifts dropping; at least one every 8 weeks.
   * Sleep: bed WITHOUT PHONE always, 8 h+, wake naturally (no fixed alarm). Gentle note only: a roughly steady bedtime helps.
   * Format: a premium plan page — build it CLOSER TO THE TIME (after the 24 Dec review / around 27 Dec), not now. Skin timeline as already agreed (azelaic nightly from 10 Jan, ascorbyl glucoside AM from mid-Jan, one new product at a time).
+- 15 Dec 2026: Spring shredded plan page v1 PUBLISHED at https://claude.ai/artifact/5toeW1G152kfFb6c7cr6nB (source: cut-block-71/plans/spring-shredded.html; working copy scratchpad plan/spring.html). Update it after the 24 Dec review (rest days, start weight, test dates, study blocks).
