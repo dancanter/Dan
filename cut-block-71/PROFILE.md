@@ -393,3 +393,4 @@ Data & backup → Load to bring it across.
 - 16 Dec 2026: Dan's call: Jan–Mar steps = 10,000–12,000 average per day, judged weekly, never chased; lower days after hard sessions fine; regularly over 13,000 is too much (app v335).
 - 16 Dec 2026 (later): steps clarified by Dan: weekly AVERAGE 10,000–12,000, 12,000 is the ceiling for the average; single days can be lower or higher (no daily cap). App v336.
 - 16 Dec 2026 (later): Dan: no 'Spring season' phase planned yet (removed from the Jan–Mar timeline, app v337). Jan–Mar running = 3 runs a week: short sprints (80–100 m) + 1 rotating interval session + 1 longer easy run anywhere 5–10 km.
+- 16 Dec 2026 (later): Jan–Mar camp now counts longer runs (goal longWk:1, 12 over the camp; continuous non-hard runs of 4.95 km+), alongside hard runs and short sprints. Weight lost since day 1 + loss rate + goal zone 123–124 shown on the camp card. App v338.
