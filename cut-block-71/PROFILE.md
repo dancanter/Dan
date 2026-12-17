@@ -442,3 +442,4 @@ Data & backup → Load to bring it across.
 - 17 Dec (v371): Dan loved the Ferrero pot (raisin version) — main lunch. Tweaks saved: raisins for dates, ½ tsp (2–3 g) coconut oil in the shell, 60–80 g strawberries (patted dry) sometimes.
 - 17 Dec (v372): recipe book section '🍫 Shell pots (like the Ferrero)': Bounty, Twix (date caramel), Snickers, Black Forest, Strawberry Ferrero, Raspberry ripple, Chocolate orange, Mint choc chip, Banoffee, Strawberry cheesecake, Apple crumble, Cookie dough (~320–420 incl 120 ml milk, 35–40 g; + kiwi).
 - 17 Dec: plan changed again by Dan: Thu walk + shoulders at home (+ back neck, abs); Fri 4 × 800 hard-if-fresh; Sat stress-free rest (he suggested sprints Sat; I moved them to Sun 20 to keep Saturday off — his call); Sun short sprints (+ gym if fresh). DB v1924.
+- 17 Dec (v373): routine section adds a weekly shop list; tea rotation says fresh fish not smoked. Dan will ask about Xmas foods separately.
